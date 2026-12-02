@@ -1,0 +1,8 @@
+# Dados grandes (baixar pelo Kaggle, veja o README)
+data/*.csv
+!data/populacao_uf.csv
+
+# Arquivos temporários
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
